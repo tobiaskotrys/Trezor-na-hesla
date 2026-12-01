@@ -3,13 +3,13 @@
 Program v příkazové řádce, který ukládá hesla do jednoho zašifrovaného souboru.
 Bez hlavního hesla se z něj nic nepřečte. K otevření je navíc potřeba kód z e-mailu.
 
- ##JAK SPUSTIT
+ ## JAK SPUSTIT
 
 Je potřeba Python 3.9+ a knihovna cryptography:
 
     pip install -r requirements.txt
 
-##PŘÍKAZY:
+## PŘÍKAZY:
 
     python trezor.py vytvor tym.vault --email jana@example.com
     python trezor.py pridej tym.vault
@@ -18,7 +18,7 @@ Je potřeba Python 3.9+ a knihovna cryptography:
 
 Test: python -m unittest -v test_trezor
 
-##JAK TO FUNGUJE
+## JAK TO FUNGUJE
 
 Uživatel vytvoří trezor pomocí hlavního hesla a svého e-mailu. Heslo se nikam
 neukládá. Vygeneruje se náhodná "sůl" a z hesla a soli se spočítá klíč. Podle
@@ -38,7 +38,7 @@ Při otevření se zadá hlavní heslo, program zkontroluje, jestli je e-mail me
 pokusy a jde použít jen jednou. Skutečný e-mail se neodesílá, kód se jen vypíše
 do konzole. Až po správném kódu se ukážou záznamy.
 
-##CO CHYBÍ
+## CO CHYBÍ
 
 - skutečné posílání kódu e-mailem
 - zálohování trezoru (když se soubor poškodí, jsou data pryč)
@@ -47,16 +47,16 @@ do konzole. Až po správném kódu se ukážou záznamy.
 - úprava a mazání záznamů
 - grafické rozhraní, teď je to jen konzole
 
-##OTÁZKA: CO KDYŽ NĚKDO UPRAVÍ PROGRAM A PŘESKOČÍ KONTROLU KÓDEM?
+## OTÁZKA: CO KDYŽ NĚKDO UPRAVÍ PROGRAM A PŘESKOČÍ KONTROLU KÓDEM?
 
 Kód z e-mailu kontroluje jen můj program. Kdokoliv by mohl napsat vlastní script, kde obejde ověření kódem. Pořád ale potřebuje hlavní heslo, protože bez něj
 data nejdou dešifrovat. Skutečnou ochranu by potřeboval server, který kód ověří.
 
-##DÉLKA PRÁCE
+## DÉLKA PRÁCE
 
 Zhruba 5 až 6 hodin i s učením a zkoušením, nepočítal jsem přesně.
 
-##AI
+## AI
 
 Použil jsem Claude jako průvodce při učení. Vysvětloval mi, jak věci fungují,
 a kód jsem psal, spouštěl a kontroloval sám krok za krokem.
