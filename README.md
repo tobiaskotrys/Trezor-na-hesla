@@ -40,6 +40,7 @@ do konzole. Až po správném kódu se ukážou záznamy.
 
 ## CO CHYBÍ
 
+- oprava vypsání počtu záznamů ("1 záznamů")
 - skutečné posílání kódu e-mailem
 - zálohování trezoru (když se soubor poškodí, jsou data pryč)
 - zápis dvou lidí současně (druhý přepíše změny prvního)
