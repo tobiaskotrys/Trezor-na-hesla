@@ -47,6 +47,9 @@ do konzole. Až po správném kódu se ukážou záznamy.
 - vlastní heslo pro každého člena, odebrání člena
 - úprava a mazání záznamů
 - grafické rozhraní, teď je to jen konzole
+- Přidání obsahu zabezpečené kódem z e-mailu
+- kdokoliv může přidat kohokoliv
+- vypsání seznamu povolených e-mailů
 
 ## OTÁZKA: CO KDYŽ NĚKDO UPRAVÍ PROGRAM A PŘESKOČÍ KONTROLU KÓDEM?
 
